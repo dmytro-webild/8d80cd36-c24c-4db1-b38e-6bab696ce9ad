@@ -147,7 +147,7 @@ export default function LandingPage() {
       background={{ variant: "sparkles-gradient" }}
       tag="EMPIEZA AHORA"
       title="Reclama Tu Estatus de Élite"
-      description="Deja de adivinar tu progreso y empieza a optimizar. Ponte en contacto con nuestro equipo hoy."
+      description="Contacto: C. Francia 1623 | Tel: 33 2042 2195 | Horario: Lun-Vie 7am-9pm, Sáb 8am-2pm. Sitio web: bestronger.mx"
       buttons={[{ text: "Reservar Consulta", href: "#" }]}
     />
   </div>
@@ -156,7 +156,7 @@ export default function LandingPage() {
       <FooterLogoEmphasis
       columns={[
         { items: [{ label: "Servicios", href: "#features" }, { label: "Sobre Nosotros", href: "#about" }, { label: "Contacto", href: "#contact" }] },
-        { items: [{ label: "Política de Privacidad", href: "#" }, { label: "Términos de Servicio", href: "#" }] },
+        { items: [{ label: "Dirección: C. Francia 1623", href: "#" }, { label: "Tel: 33 2042 2195", href: "tel:3320422195" }, { label: "Web: bestronger.mx", href: "https://bestronger.mx" }] },
       ]}
       logoText="BE STRONGER"
     />
