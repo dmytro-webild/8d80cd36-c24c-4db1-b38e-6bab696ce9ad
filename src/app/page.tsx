@@ -31,14 +31,10 @@ export default function LandingPage() {
   <div id="nav" data-section="nav">
       <NavbarStyleApple
       navItems={[
-        {
-          name: "About",          id: "#about"},
-        {
-          name: "Services",          id: "#features"},
-        {
-          name: "Testimonials",          id: "#testimonials"},
-        {
-          name: "Contact",          id: "#contact"},
+        { name: "Sobre Nosotros", id: "#about" },
+        { name: "Servicios", id: "#features" },
+        { name: "Testimonios", id: "#testimonials" },
+        { name: "Contacto", id: "#contact" },
       ]}
       brandName="BE STRONGER"
     />
@@ -46,30 +42,21 @@ export default function LandingPage() {
 
   <div id="hero" data-section="hero">
       <HeroBillboardCarousel
-      background={{
-        variant: "sparkles-gradient"}}
-      title="Unleash Your True Human Potential"
-      description="Elite performance coaching for those who demand excellence. We optimize physiology, mindset, and recovery to help you outperform the competition."
-      tag="ELITE PERFORMANCE"
+      background={{ variant: "sparkles-gradient" }}
+      title="Libera Tu Verdadero Potencial Humano"
+      description="Coaching de rendimiento de élite para quienes exigen excelencia. Optimizamos tu fisiología, mentalidad y recuperación para superar a la competencia."
+      tag="RENDIMIENTO DE ÉLITE"
       buttons={[
-        {
-          text: "Start Coaching",          href: "#contact"},
-        {
-          text: "Learn Our Methodology",          href: "#about"},
+        { text: "Empezar Coaching", href: "#contact" },
+        { text: "Nuestra Metodología", href: "#about" },
       ]}
       mediaItems={[
-        {
-          imageSrc: "http://img.b2bpic.net/free-photo/full-shot-man-stretching_23-2149142342.jpg",          imageAlt: "Dynamic Performance"},
-        {
-          imageSrc: "http://img.b2bpic.net/free-photo/portrait-youg-afro-american-sports-man-doing-pushup-exercise_171337-8271.jpg",          imageAlt: "Muscle Focus"},
-        {
-          imageSrc: "http://img.b2bpic.net/free-photo/abstract-background-with-colorful-lights_23-2147881558.jpg",          imageAlt: "Motion Blur"},
-        {
-          imageSrc: "http://img.b2bpic.net/free-photo/3d-gym-equipment_23-2151114233.jpg",          imageAlt: "Gym Facility"},
-        {
-          imageSrc: "http://img.b2bpic.net/free-photo/side-view-woman-stretching_23-2148267181.jpg",          imageAlt: "Sprint Movement"},
-        {
-          imageSrc: "http://img.b2bpic.net/free-photo/physical-activity-stats-around-person_23-2150163347.jpg",          imageAlt: "Pulse Analytics"},
+        { imageSrc: "http://img.b2bpic.net/free-photo/full-shot-man-stretching_23-2149142342.jpg", imageAlt: "Rendimiento Dinámico" },
+        { imageSrc: "http://img.b2bpic.net/free-photo/portrait-youg-afro-american-sports-man-doing-pushup-exercise_171337-8271.jpg", imageAlt: "Enfoque Muscular" },
+        { imageSrc: "http://img.b2bpic.net/free-photo/abstract-background-with-colorful-lights_23-2147881558.jpg", imageAlt: "Desenfoque de Movimiento" },
+        { imageSrc: "http://img.b2bpic.net/free-photo/3d-gym-equipment_23-2151114233.jpg", imageAlt: "Instalaciones de Gimnasio" },
+        { imageSrc: "http://img.b2bpic.net/free-photo/side-view-woman-stretching_23-2148267181.jpg", imageAlt: "Movimiento de Sprint" },
+        { imageSrc: "http://img.b2bpic.net/free-photo/physical-activity-stats-around-person_23-2150163347.jpg", imageAlt: "Análisis de Pulso" },
       ]}
     />
   </div>
@@ -77,10 +64,9 @@ export default function LandingPage() {
   <div id="about" data-section="about">
       <TextAbout
       useInvertedBackground={false}
-      title="Science-Based Performance Coaching"
+      title="Coaching de Rendimiento Basado en Ciencia"
       buttons={[
-        {
-          text: "Meet The Coaches",          href: "#contact"},
+        { text: "Conoce a los Entrenadores", href: "#contact" },
       ]}
     />
   </div>
@@ -90,15 +76,12 @@ export default function LandingPage() {
       textboxLayout="split"
       useInvertedBackground={true}
       features={[
-        {
-          title: "Physiological Data",          description: "Continuous monitoring and analysis of your performance metrics.",          imageSrc: "http://img.b2bpic.net/free-photo/data-stats-around-person-doing-physical-activity_23-2150165183.jpg",          imageAlt: "Data"},
-        {
-          title: "Custom Nutrition",          description: "Precision meal planning tailored to your exact metabolic needs.",          imageSrc: "http://img.b2bpic.net/free-photo/healthy-food-with-dumbbells-wooden-background_23-2147882203.jpg",          imageAlt: "Nutrition"},
-        {
-          title: "Recovery Protocols",          description: "Sleep, inflammation management, and CNS recovery coaching.",          imageSrc: "http://img.b2bpic.net/free-photo/still-life-foam-roller_23-2151817394.jpg",          imageAlt: "Recovery"},
+        { title: "Datos Fisiológicos", description: "Monitoreo continuo y análisis de tus métricas de rendimiento.", imageSrc: "http://img.b2bpic.net/free-photo/data-stats-around-person-doing-physical-activity_23-2150165183.jpg", imageAlt: "Datos" },
+        { title: "Nutrición Personalizada", description: "Planificación de comidas de precisión adaptada a tus necesidades metabólicas exactas.", imageSrc: "http://img.b2bpic.net/free-photo/healthy-food-with-dumbbells-wooden-background_23-2147882203.jpg", imageAlt: "Nutrición" },
+        { title: "Protocolos de Recuperación", description: "Coaching sobre sueño, control de la inflamación y recuperación del SNC.", imageSrc: "http://img.b2bpic.net/free-photo/still-life-foam-roller_23-2151817394.jpg", imageAlt: "Recuperación" },
       ]}
-      title="Comprehensive Optimization"
-      description="We bridge the gap between amateur effort and elite results through advanced methodologies."
+      title="Optimización Integral"
+      description="Cerramos la brecha entre el esfuerzo amateur y los resultados de élite mediante metodologías avanzadas."
     />
   </div>
 
@@ -109,15 +92,12 @@ export default function LandingPage() {
       gridVariant="uniform-all-items-equal"
       useInvertedBackground={false}
       metrics={[
-        {
-          id: "m1",          value: "15%",          description: "Avg. V02 Max Increase"},
-        {
-          id: "m2",          value: "22%",          description: "Recovery Speed Up"},
-        {
-          id: "m3",          value: "400+",          description: "Elite Athletes Coached"},
+        { id: "m1", value: "15%", description: "Aumento Promedio V02 Max" },
+        { id: "m2", value: "22%", description: "Aceleración de Recuperación" },
+        { id: "m3", value: "400+", description: "Atletas de Élite Entrenados" },
       ]}
-      title="Proven Performance Results"
-      description="Numbers define the truth. Here is the impact we deliver to our clients."
+      title="Resultados Comprobados"
+      description="Los números definen la verdad. Estos son los resultados que entregamos a nuestros clientes."
     />
   </div>
 
@@ -127,19 +107,12 @@ export default function LandingPage() {
       useInvertedBackground={true}
       animationType="depth-3d"
       testimonials={[
-        {
-          id: "t1",          name: "Johnathan Doe",          role: "Pro Athlete",          testimonial: "BE STRONGER fundamentally changed how I train and recover. My performance levels have never been this consistent.",          imageSrc: "http://img.b2bpic.net/free-photo/handsome-dark-skinned-tired-male-jogger-having-rest-riverside-after-every-morning-outdoor-workout-sitting-pavement-thinking-about-his-future-career-looking-serious-sad-thoughtful_273609-1180.jpg"},
-        {
-          id: "t2",          name: "Sarah Smith",          role: "Triathlete",          testimonial: "The precision of their data-driven approach is unmatched. I finally feel like I have an elite team behind me.",          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-sportive-girl-posing-with-crossed-arms-dark-wall_176420-624.jpg"},
-        {
-          id: "t3",          name: "Michael Chen",          role: "Executive",          testimonial: "I needed to perform at work as hard as I do in the gym. This coaching program helped me balance both perfectly.",          imageSrc: "http://img.b2bpic.net/free-photo/modern-businessman-low-angle-view-confident-handsome-man-elegant-suit-looking-away-while-standing-outdoors-against-skyscraper-background_613910-20119.jpg"},
-        {
-          id: "t4",          name: "Emma Watson",          role: "Professional Runner",          testimonial: "Their recovery protocols saved my season. I am now stronger and faster than I was three years ago.",          imageSrc: "http://img.b2bpic.net/free-photo/portrait-redhead-bearded-male-eyeglasses-dressed-elegant-wool-suit-grey-background_613910-15599.jpg"},
-        {
-          id: "t5",          name: "David V.",          role: "Performance Enthusiast",          testimonial: "Hands down the most professional performance coaching in the industry.",          imageSrc: "http://img.b2bpic.net/free-photo/smiling-athletic-man-black-background_613910-9870.jpg"},
+        { id: "t1", name: "Juan Pérez", role: "Atleta Pro", testimonial: "Extraordinaria atención, las terapias de rehabilitación insuperables!!!", imageSrc: "http://img.b2bpic.net/free-photo/handsome-dark-skinned-tired-male-jogger-having-rest-riverside-after-every-morning-outdoor-workout-sitting-pavement-thinking-about-his-future-career-looking-serious-sad-thoughtful_273609-1180.jpg" },
+        { id: "t2", name: "María Gómez", role: "Triatleta", testimonial: "Excelente trato por parte de los instructores, siempre al pendiente de ti.", imageSrc: "http://img.b2bpic.net/free-photo/beautiful-sportive-girl-posing-with-crossed-arms-dark-wall_176420-624.jpg" },
+        { id: "t3", name: "Carlos Ruiz", role: "Ejecutivo", testimonial: "Excelente servicio y trato personalizado", imageSrc: "http://img.b2bpic.net/free-photo/modern-businessman-low-angle-view-confident-handsome-man-elegant-suit-looking-away-while-standing-outdoors-against-skyscraper-background_613910-20119.jpg" },
       ]}
-      title="Client Success Stories"
-      description="See why high-performers trust BE STRONGER with their legacy."
+      title="Testimonios de Clientes"
+      description="Descubre por qué los de alto rendimiento confían en BE STRONGER."
     />
   </div>
 
@@ -147,10 +120,9 @@ export default function LandingPage() {
       <SocialProofOne
       textboxLayout="default"
       useInvertedBackground={false}
-      names={[
-        "PerformLab",        "EliteSports",        "PulseMetrics",        "CoreFitness",        "BioMedica",        "ActionSync",        "PeakPerformance"]}
-      title="Trusted By Industry Leaders"
-      description="We are proud to partner with the world's most innovative performance and wellness labs."
+      names={["PerformLab", "EliteSports", "PulseMetrics", "CoreFitness", "BioMedica", "ActionSync", "PeakPerformance"]}
+      title="Con la Confianza de Líderes de la Industria"
+      description="Estamos orgullosos de asociarnos con los laboratorios de bienestar y rendimiento más innovadores."
     />
   </div>
 
@@ -159,15 +131,12 @@ export default function LandingPage() {
       textboxLayout="default"
       useInvertedBackground={true}
       faqs={[
-        {
-          id: "q1",          title: "Who is this for?",          content: "Our coaching is for high-performers, elite athletes, and driven executives ready to take their health to the next level."},
-        {
-          id: "q2",          title: "How do we start?",          content: "Schedule an initial discovery call where we'll review your current performance goals and history."},
-        {
-          id: "q3",          title: "Is this remote?",          content: "Yes, we work with elite clients globally using digital monitoring tools to provide real-time coaching."},
+        { id: "q1", title: "¿Para quién es esto?", content: "Nuestro coaching es para personas de alto rendimiento, atletas de élite y ejecutivos decididos a llevar su salud al siguiente nivel." },
+        { id: "q2", title: "¿Cómo empezamos?", content: "Programa una llamada de descubrimiento inicial donde revisaremos tus metas actuales de rendimiento y tu historial." },
+        { id: "q3", title: "¿Es esto remoto?", content: "Sí, trabajamos con clientes de élite a nivel mundial utilizando herramientas digitales de monitoreo para brindar coaching en tiempo real." },
       ]}
-      title="Common Questions"
-      description="Clarifying our process to help you get started."
+      title="Preguntas Frecuentes"
+      description="Clarificamos nuestro proceso para ayudarte a comenzar."
       faqsAnimation="slide-up"
     />
   </div>
@@ -175,39 +144,19 @@ export default function LandingPage() {
   <div id="contact" data-section="contact">
       <ContactCTA
       useInvertedBackground={false}
-      background={{
-        variant: "sparkles-gradient"}}
-      tag="GET STARTED"
-      title="Claim Your Elite Status"
-      description="Stop guessing your progress and start optimizing. Get in touch with our team today."
-      buttons={[
-        {
-          text: "Book Consultation",          href: "#"},
-      ]}
+      background={{ variant: "sparkles-gradient" }}
+      tag="EMPIEZA AHORA"
+      title="Reclama Tu Estatus de Élite"
+      description="Deja de adivinar tu progreso y empieza a optimizar. Ponte en contacto con nuestro equipo hoy."
+      buttons={[{ text: "Reservar Consulta", href: "#" }]}
     />
   </div>
 
   <div id="footer" data-section="footer">
       <FooterLogoEmphasis
       columns={[
-        {
-          items: [
-            {
-              label: "Services",              href: "#features"},
-            {
-              label: "About",              href: "#about"},
-            {
-              label: "Contact",              href: "#contact"},
-          ],
-        },
-        {
-          items: [
-            {
-              label: "Privacy Policy",              href: "#"},
-            {
-              label: "Terms of Service",              href: "#"},
-          ],
-        },
+        { items: [{ label: "Servicios", href: "#features" }, { label: "Sobre Nosotros", href: "#about" }, { label: "Contacto", href: "#contact" }] },
+        { items: [{ label: "Política de Privacidad", href: "#" }, { label: "Términos de Servicio", href: "#" }] },
       ]}
       logoText="BE STRONGER"
     />
